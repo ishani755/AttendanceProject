@@ -2,7 +2,5 @@ credentials.json
 .env
 attendance_env/
 __pycache__/
-attendance_env/
-__pycache__/
 *.pyc
-.env
+*.whl
